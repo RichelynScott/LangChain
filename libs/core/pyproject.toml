@@ -38,7 +38,7 @@ typing = [
 ]
 dev = [
     "jupyter<2.0.0,>=1.0.0",
-    "setuptools<68.0.0,>=67.6.1",
+    "setuptools>=67.6.1,<84.0.0",
     "grandalf<1.0,>=0.8",
 ]
 test = [
